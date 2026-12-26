@@ -1,0 +1,6 @@
+{
+  "name": "Zippto Night Owl Analytics",
+  "description": "Executive unit economics, A/B experiment readout, data quality audit, 12-question SQL answer table, 4-week demand forecast, and CFO memo for Zippto's midnight-to-4 AM grocery delivery launch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
